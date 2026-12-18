@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VR Police Tactical Stair Drill</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <aside id="hud">
+      <div class="hud-header">
+        <span class="hud-title">DRILL 04</span>
+        <span id="drill-status" class="badge state-ready">READY</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="drill-progress-fill"></div>
+      </div>
+
+      <div class="stats-row">
+        <span>Grabs <strong id="drill-grabs">0</strong></span>
+        <span>Alt <strong id="drill-alt">0</strong></span>
+        <span>Slips <strong id="drill-slips">0</strong></span>
+      </div>
+
+      <div class="hands-panel">
+        <div class="hand-row">
+          <div class="hand-row-top">
+            <span>L</span>
+            <span id="left-hand-state">FREE</span>
+          </div>
+          <div class="trigger-bar">
+            <div id="left-trigger-meter" class="trigger-fill"></div>
+          </div>
+        </div>
+
+        <div class="hand-row">
+          <div class="hand-row-top">
+            <span>R</span>
+            <span id="right-hand-state">FREE</span>
+          </div>
+          <div class="trigger-bar">
+            <div id="right-trigger-meter" class="trigger-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-grid">
+        <button id="btn-demo" class="hud-btn primary">Auto Demo</button>
+        <button id="btn-reset" class="hud-btn">Reset</button>
+        <button id="btn-belay" class="hud-btn active">Belay: ON</button>
+        <button id="btn-audio" class="hud-btn">Audio: ON</button>
+      </div>
+
+      <div id="drill-grade-banner" class="hidden">
+        <span>COMPLETE</span>
+        <span id="drill-grade-value">S</span>
+      </div>
+    </aside>
+
+    <div class="help-box">
+      <strong>VR Headset:</strong> Point hand into a glowing 3D grab point on the handrail, squeeze <strong>Controller Trigger</strong>, and pull downward/back to climb up the stair.<br />
+      <strong>Desktop Test:</strong> <code>WASD</code> walk, <strong>Right-Drag</strong> look, aim at a 3D grab point + <strong>Left-Drag Down</strong> (or <code>Q</code>/<code>E</code> triggers) to pull climb, or click <strong>Auto Demo</strong>.
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
